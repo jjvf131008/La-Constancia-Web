@@ -86,10 +86,10 @@ h2,h3,p{max-width:1000px}
 /* FUENTES */
 .fuentes{padding-top:80px;padding-bottom:80px;background:#f4f6f0}
 .lista-fuentes{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.lista-fuentes article{background:white;padding:23px;border-radius:9px;border:1px solid #e5e9e2}
-.lista-fuentes h3{color:var(--verde);font-size:17px;margin-bottom:10px}
-.lista-fuentes p{color:#647066;font-size:14px;margin-bottom:12px}
-.lista-fuentes a{color:var(--verde);font-weight:bold;font-size:14px}
+.lista-fuentes article{background:white;padding:18px;border-radius:9px;border:1px solid #e5e9e2}
+.lista-fuentes h3{color:var(--verde);font-size:15px;margin-bottom:8px}
+.lista-fuentes p{color:#647066;font-size:12.5px;line-height:1.5;margin-bottom:10px}
+.lista-fuentes a{color:var(--verde);font-weight:bold;font-size:12.5px}
 
 /* PIE DE PAGINA */
 .pie-pagina{background:#102b1d;color:white;text-align:center;padding:35px 20px}
@@ -118,3 +118,26 @@ section{padding-left:5%;padding-right:5%}
 .introduccion{padding-top:60px;padding-bottom:60px}
 .mapa-comunitario{padding:18px}
 }
+
+/* TARJETAS CON INFORMACION AMPLIADA */
+.tarjeta-contenido{padding:26px}
+.tarjeta h3{font-size:20px;line-height:1.35}
+.tarjeta p{max-width:none;margin:0 0 14px;text-align:left}
+.tarjeta p:last-child{margin-bottom:0}
+.numero-tarjeta{display:inline-block;color:#9a744d;font-size:11px;font-weight:bold;letter-spacing:1.2px;margin-bottom:9px}
+.boton-fuente{display:inline-block;margin-top:9px;padding:7px 12px;border-radius:5px;background:#e8f0e7;color:#245c3a!important;text-decoration:none!important;font-size:12px;font-weight:bold;transition:background .2s}
+.boton-fuente:hover{background:#d5e4d4}
+.mapas-dobles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px;align-items:start}
+.mapas-dobles figure{min-width:0;margin:0;padding:14px;background:#f7f9f6;border-radius:10px}
+.mapas-dobles img{width:100%;height:350px;object-fit:contain;margin:0 auto 10px}
+.mapas-dobles figcaption{font-size:13px;color:#647066;line-height:1.5}
+@media(max-width:768px){.mapas-dobles{grid-template-columns:1fr}.mapas-dobles img{height:auto;max-height:450px}}
+
+
+/* Fotografias integradas en las tarjetas de actividades y sectores */
+.foto-tarjeta{margin:20px 0 4px;background:#f5f7f3;border-radius:10px;overflow:hidden;text-align:center;}
+.foto-tarjeta img{display:block;width:100%;height:235px;object-fit:contain;background:#e9eee8;padding:8px;}
+.foto-tarjeta figcaption{padding:11px 13px 14px;color:#59645b;font-size:.84rem;line-height:1.55;}
+.foto-tarjeta .boton-fuente{display:inline-block;margin-top:7px;padding:7px 12px;border-radius:6px;background:#e1ecdf;color:#285a38;text-decoration:none;font-weight:600;}
+.foto-tarjeta .boton-fuente:hover{background:#cbdcc8;}
+.foto-tarjeta .nota-foto{display:inline-block;margin-top:7px;color:#737d73;font-style:italic;}
